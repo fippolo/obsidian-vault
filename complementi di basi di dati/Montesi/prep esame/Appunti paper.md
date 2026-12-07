@@ -7,8 +7,9 @@ intro:
 - XQuery
 - XPath
 - intro paper
-- FLWOR
+
 
 
 corpo:
 - xpath 3.0
+- FLOWR
