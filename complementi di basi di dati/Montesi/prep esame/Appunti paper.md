@@ -14,4 +14,5 @@ corpo:
 - xpath 3.0
 - FLOWR
 - group by
+- count
 - 
