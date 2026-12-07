@@ -14,5 +14,8 @@ corpo:
 - xpath 3.0
 - FLOWR
 - group by
+	- grouping key, grouping variables
+	- type and atomization
 - count
+- windowing
 - 
