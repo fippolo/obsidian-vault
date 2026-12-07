@@ -7,6 +7,7 @@ intro:
 - XQuery
 - XPath
 - intro paper
+(trovato interessante il versionamento)
 
 corpo:
 - xpath 3.0
