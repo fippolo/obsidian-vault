@@ -6,4 +6,8 @@ intro:
 - XML
 - XQuery
 - XPath
-- intro 
+- intro paper
+
+corpo:
+- xpath 3.0
+- 
