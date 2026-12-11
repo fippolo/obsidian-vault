@@ -18,4 +18,4 @@ corpo:
 	- type and atomization
 - count
 - windowing
-- 
+- higher order functions
