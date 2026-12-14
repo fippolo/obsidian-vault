@@ -19,3 +19,4 @@ corpo:
 - count
 - windowing
 - higher order functions
+- annotations
