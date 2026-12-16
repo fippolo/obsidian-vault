@@ -24,4 +24,5 @@ Per effettuare l'acquisizione abbiamo tentato di eseguire il boot nei seguenti s
 - grml32-small_2024.02
 - SuSe LINUX 7.3 (dvd computer magazine gennaio 2002)
 - alpine-standard-3.25.1-x86
-i primi tre non sono stati in grado di terminare l'esecuzione di avvio e di quindi fornire un ambiente funzionante sul quale svolgere l'acquisizione dato che durante il processo di boot delle distribuzioni una volta caricato il kernel sulla ram tutte fallivano 
+i primi tre non sono stati in grado di terminare l'esecuzione di avvio e di quindi fornire un ambiente funzionante sul quale svolgere l'acquisizione dato che durante il processo di boot delle distribuzioni una volta caricato il kernel sulla ram tutte fallivano in un errore `Kernel panic - not syncing: No working init found.` che può essere causato da vari fattori e seppur non si possa affermare con certezza crediamo che la causa più probabile sia l'assenza di memoria ram sufficiente per caricare i sistemi operativi.
+SuSe linux 7.3 è stato invece scartato perché non fornisce completamente tutti gli strumenti software necessari per fare un acquisizione 
