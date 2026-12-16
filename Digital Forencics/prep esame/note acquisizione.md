@@ -13,3 +13,7 @@ Mario Rossi : autologin
 WIN XP Ok
 no WiFi 
 ```
+
+per l'acquisizione abbiamo deciso di avviare la macchina e di eseguire il boot da un supporto esterno (memoria usb) contenente un sistema operativo, questa pratica ci ha permesso di svolgere l'acquisizione senza mai rischiare di modificare accidentalmente i dati contenuti nella memoria interna del portatile.
+Al primo avvio il bios del portatile riporta un errore con il clock interno di sistema indicando che la batteria cmos è assente o scarica ciò implica che la memoria rom contenente la configurazione del bios è stata riportata alle condizioni di fabbrica, non sarà quindi oggetto dell'acquisizione.
+il laptop è un IBM
