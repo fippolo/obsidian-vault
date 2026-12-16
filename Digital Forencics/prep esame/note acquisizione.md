@@ -82,4 +82,5 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 	- spengo la macchina
 
 
-da notare che sarebbe stato opportuno verificare che l'immagine creata fosse identica bit per bit al disco utilizzando l'hash sha 256 con il comando  ``  ma non è stato possi 
+da notare che sarebbe stato opportuno verificare che l'immagine creata fosse identica bit per bit al disco utilizzando l'hash sha 256 con il comando `sudo sha256sum /dev/sda /mnt/acq/R40-full.raw | tee /mnt/acq/R40-full.sha256`
+ma non è stato possibile, visti gli errori nella lettura dell'hard disk è impossibile calcolarne l'hash e anche se si riuscisse i dati al suo interno possono risultare diversi se letti in diversi momenti anche se nulla ha concretamente cambiato il contenuto della memoria
