@@ -19,4 +19,9 @@ Al primo avvio il bios del portatile riporta un errore con il clock interno di s
 il laptop è un IBM R40 Type 2682-CG3 con il numero seriale KBHB634
 su uno sticker nel retro è anche riportato un indirizzo mac 00:06:1B:D3:07:DC.
 Per effettuare l'acquisizione abbiamo tentato di eseguire il boot nei seguenti sistemi operativi:
-- 
+- Caine4.0 (32 bit)
+- kali-linux-2024.3-live-i386
+- grml32-small_2024.02
+- SuSe LINUX 7.3 (dvd computer magazine gennaio 2002)
+- alpine-standard-3.25.1-x86
+i primi tre non sono stati in grado di terminare l'esecuzione di avvio e di quindi fornire un ambiente funzionante sul quale svolgere l'acquisizione dato che durante il processo di boot delle distribuzioni una volta caricato il kernel sulla ram tutte fallivano 
