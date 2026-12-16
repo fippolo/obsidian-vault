@@ -69,4 +69,4 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 - `cd /mnt/acq`
 	- idem a sopra
 - `dd if=/dev/sda of=/mnt/acq/R40-02.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-02.log`
-	- 
+	- identico ai comandi dd precedenti ma utilizzando conv=noerror,sync quando c'è un errore di lettura probabilmente dovuto a bad sectors dd riempre i dati non reperibili con 0 e continua a tentare la lettura di tutto il disco risultando in un immagine complenta
