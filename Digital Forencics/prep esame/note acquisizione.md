@@ -29,6 +29,8 @@ SuSe linux 7.3 è stato invece scartato perché non fornisce completamente tutti
 Abbiamo quindi deciso di acquisire la memoria interna del laptop utilizzando alpine linux, scelto per la sua magrezza, non presenta i problemi degli altri sistemi operativi moderni provati e fornisce nella sua distribuzione live (utilizzabile da un supporto esterno senza che sia necessaria alcuna installazione) gli strumenti necessari per fare un' acquisizione.
 
 Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
-- ``
-	- per identificare le memorie di massa collegate al computer e il loro nome nel sistema operativo
+- `lsblk`
+	- per identificare le memorie di massa collegate al computer e il loro nome nel sistema operativo (/dev/sda e la sua partizione prin)
+- `cat /proc/mounts`
+	- per verificare che il disco oggetto dell'acquisizione non sia stato montato
 - 
