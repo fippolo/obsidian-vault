@@ -30,7 +30,12 @@ Abbiamo quindi deciso di acquisire la memoria interna del laptop utilizzando alp
 
 Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 - `lsblk`
-	- per identificare le memorie di massa collegate al computer e il loro nome nel sistema operativo (/dev/sda e la sua partizione prin)
+	- per identificare le memorie di massa collegate al computer e il loro nome nel sistema operativo concludendo che /dev/sda e la sua partizione principale e unica /dev/sda1 sono l'obbiettivo da acquisire
 - `cat /proc/mounts`
 	- per verificare che il disco oggetto dell'acquisizione non sia stato montato
-- 
+- `blockdev --setro /dev/sda`
+- `blockdev --setro /dev/sda1`
+	- per impostare le memori in read only anche se non sono state montate nel sistema operativo per evitare scritture accidentali
+- `fdisk -l`
+	- per avere ulteriori informazioni sui dischi connessi
+- ``
