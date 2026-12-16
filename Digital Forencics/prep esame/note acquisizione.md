@@ -43,7 +43,12 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 	- per identificare la chiavetta appena inserita
 - `mkdir /mnt/acq`
 	- per creare la cartella su cui verrà montata la partizione principale e unica della chiavetta
+- `mount -t exfat /dev/sdd1 /mnt/acq`
+	- montare la memoria usb esterna su cui verrà salvata l'acquisizione
 - `cat /sys/block/sda/device/model`
 	- per identificare il modello del disco rigido soggetto al acquisizione. Risultato essere un HITACHI DK23EA-3
 - `cat /sys/block/sda/queue/logical_block_size`
-	- per identifi
+	- per identificare la dimensione dei blocchi 
+- `dd if=/dev/sda of=/mnt/acq/R40-int.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-int.log`
+- `dd if=/dev/sda of=/mnt/acq/R40-int2.raw bs=512 conv=noerror,sync 2>/mnt/acq/R402.log`
+- `dd if=/dev/sda of=/mnt/acq/R40.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40.log`
