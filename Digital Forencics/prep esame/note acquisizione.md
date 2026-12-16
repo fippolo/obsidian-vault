@@ -68,5 +68,6 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 	- idem a sopra ma cona la nuova chiavetta
 - `cd /mnt/acq`
 	- idem a sopra
-- `dd if=/dev/sda of=/mnt/acq/R40-02.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-02.log`
+- `dd if=/dev/sda of=/mnt/acq/R40-full.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-full.log`
 	- identico ai comandi dd precedenti ma utilizzando conv=noerror,sync quando c'è un errore di lettura probabilmente dovuto a bad sectors dd riempre i dati non reperibili con 0 e continua a tentare la lettura di tutto il disco risultando in un immagine complenta
+- `sha256sum R40-full.raw > R40-`
