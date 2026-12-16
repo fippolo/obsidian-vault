@@ -50,5 +50,15 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 - `cat /sys/block/sda/queue/logical_block_size`
 	- per identificare la dimensione dei blocchi 
 - `dd if=/dev/sda of=/mnt/acq/R40-int.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-int.log`
-- `dd if=/dev/sda of=/mnt/acq/R40-int2.raw bs=512 conv=noerror,sync 2>/mnt/acq/R402.log`
-- `dd if=/dev/sda of=/mnt/acq/R40.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40.log`
+- `dd if=/dev/sda of=/mnt/acq/R40-int2.raw bs=512 conv=noerror,sync 2>/mnt/acq/R4-int2.log`
+- `dd if=/dev/sda of=/mnt/acq/R40-int3.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-int3.log`
+	- questi sono i comandi utilizzate per creare le 3 copie delle immagini del disco fino al primo errore di I/O dovuto al deterioramento meccanico ed elettronico di un hard disk così vecchio
+- `cd /mnt/acq`
+	- spostare la working dir del terminale sulla chiavetta che ha ricevuto le immagini
+- `sha256sum R40-int.raw > R40-int.sha256`
+- `sha256sum R40-int2.raw > R40-int2.sha256`
+- `sha256sum R40-int3.raw > R40-int3.sha256`
+	- calcolare gli hash delle copie e salvarli (sono tutte uguali)
+- `cd`
+	- riportare 
+- `umount /mnt/acq`  
