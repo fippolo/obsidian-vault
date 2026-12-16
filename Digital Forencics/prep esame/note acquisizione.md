@@ -38,4 +38,12 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 	- per impostare le memori in read only anche se non sono state montate nel sistema operativo per evitare scritture accidentali
 - `fdisk -l`
 	- per avere ulteriori informazioni sui dischi connessi
-- ``
+- inserito una secconda memoria usb sull'altra porta libera del portatile
+- `cat /proc/partitions`
+	- per identificare la chiavetta appena inserita
+- `mkdir /mnt/acq`
+	- per creare la cartella su cui verrà montata la partizione principale e unica della chiavetta
+- `cat /sys/block/sda/device/model`
+	- per identificare il modello del disco rigido soggetto al acquisizione. Risultato essere un HITACHI DK23EA-3
+- `cat /sys/block/sda/queue/logical_block_size`
+	- per identifi
