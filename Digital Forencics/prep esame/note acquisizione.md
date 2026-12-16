@@ -59,6 +59,14 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 - `sha256sum R40-int2.raw > R40-int2.sha256`
 - `sha256sum R40-int3.raw > R40-int3.sha256`
 	- calcolare gli hash delle copie e salvarli (sono tutte uguali)
-- `cd`
-	- riportare 
+- `cd /`
+	- riportare la working dir del terminale sul root del filesystem live 
 - `umount /mnt/acq`  
+	- espellere la chiavetta cone le tre acquisizioni
+- a questo punto viene rimossa la chiavetta e inserita un altra identica ma vuota
+- `mount -t exfat /dev/sdd1 /mnt/acq`
+	- idem a sopra ma cona la nuova chiavetta
+- `cd /mnt/acq`
+	- idem a sopra
+- `dd if=/dev/sda of=/mnt/acq/R40-02.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-02.log`
+	- 
