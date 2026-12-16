@@ -70,4 +70,16 @@ Una volta nel ambiente cli di alpine abbiamo eseguito i seguenti comandi:
 	- idem a sopra
 - `dd if=/dev/sda of=/mnt/acq/R40-full.raw bs=512 conv=noerror,sync 2>/mnt/acq/R40-full.log`
 	- identico ai comandi dd precedenti ma utilizzando conv=noerror,sync quando c'è un errore di lettura probabilmente dovuto a bad sectors dd riempre i dati non reperibili con 0 e continua a tentare la lettura di tutto il disco risultando in un immagine complenta
-- `sha256sum R40-full.raw > R40-`
+- `sha256sum R40-full.raw > R40-full.sha256`
+	- calcolo e salvo l'hash in sha256 dell'immagine completa
+- `stat -c %s /mnt/acq/R40-full.raw`
+	- controllo la dimensione dell'immagine per verificare che sia stato copiato l'intero disco
+- `cd /`
+	- idem a sopra
+- `umount /mnt/acq`
+	- idem a sopra
+- `poweroff`
+	- spengo la macchina
+
+
+da notare che sarebbe stato opportuno verificare che l'immagine creata fosse identica bit per bit al disco utilizzando l'hash sha 256 con il comando  ``  ma non è stato possi 
